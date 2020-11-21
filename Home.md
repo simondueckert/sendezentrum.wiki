@@ -5,7 +5,8 @@
 * ...
 
 **Ansprechen Orga:** Ludger, Rodi (Bühne), Thomas, Thomas (advi), Klaudia, Jörn, MacSnider (Podcasttisch?)
-**Ansprechen Tische, Projekte, Workshops, Sessions:** Ralf/Udo (Ultraschall), Sebastian (Studiolink), Christian (fyyd), Eric (Podlovers), Nele/Tine/Dirk/Lothar (Podcast:patinnen), Lars/Leonid (Corporate Podcasting), Daniela/Michaela/Nele (podcasterinnen.org), Thorsten (podcamp), Sebastian (Podstock
+
+**Ansprechen Tische, Projekte, Workshops, Sessions:** Ralf/Udo (Ultraschall), Sebastian (Studiolink), Christian (fyyd), Eric (Podlovers), Nele/Tine/Dirk/Lothar (Podcast:patinnen), Lars/Leonid (Corporate Podcasting), Daniela/Michaela/Nele (podcasterinnen.org), Thorsten (podcamp), Sebastian (Podstock), Sven (Grafik/Podcast Cover)
 
 # Aufgaben
 Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/projects/1).
@@ -13,6 +14,9 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 # Orga-Treffen
 ## 2020-mm-yy (tbd)
 * Teilnehmer*innen: ...
+* Wer hat wie viel Zeit? Wer will sich wo einbringen?
+* Infrastruktur: GitHub Repo, Wiki, Board, Chat (Rocket.Chat?)
+* Sendezentrum @ rC3 Map - was soll drauf? Welche "Podcasting Gimmicks" brauchen wir noch?
 * ...
 
 # Assembly-Tische
