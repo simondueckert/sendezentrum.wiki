@@ -20,5 +20,6 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 * ...
 
 # Links
+*[rC3 Assembly Liste](https://signup.c3assemblies.de/assemblies) mit der [Sendezentrum Assembly](https://signup.c3assemblies.de/assembly/777b079f-16b5-41d8-af4b-cb5d9d9bc78d).
 * [rC3 Design](https://events.ccc.de/2020/11/12/rc3-design-release/)
 * [rC3 World Howto](https://howto.rc3.world/) (die Welt basiert auf [Workadventu.re](https://howto.rc3.world/)
