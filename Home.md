@@ -15,7 +15,7 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 ## 2020-mm-yy (tbd)
 * Teilnehmer*innen: ...
 * Wer hat wie viel Zeit? Wer will sich wo einbringen?
-* Infrastruktur: GitHub Repo, Wiki, Board, Chat (Rocket.Chat?)
+* Infrastruktur: GitHub Repo, Wiki, Board, Chat (CCC Rocket.Chat im [Kanal #Sendezentrum](https://rocket.events.ccc.de/channel/sendezentrum)?)
 * Sendezentrum @ rC3 Map - was soll drauf? Welche "Podcasting Gimmicks" brauchen wir noch?
 * ...
 
