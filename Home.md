@@ -20,5 +20,5 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 * ...
 
 # Links
-* [rC3 Design](https://events.ccc.de/2020/11/12/rc3-design-release/]rC
+* [rC3 Design](https://events.ccc.de/2020/11/12/rc3-design-release/]
 * [rC3 World Howto](https://howto.rc3.world/) (die Welt basiert auf [Workadventu.re](https://howto.rc3.world/)
