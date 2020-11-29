@@ -15,9 +15,14 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 ## 2020-mm-yy (tbd)
 * Teilnehmer*innen: ...
 * Wer hat wie viel Zeit? Wer will sich wo einbringen?
-* Infrastruktur: GitHub Repo, Wiki, Board, Chat (CCC Rocket.Chat im [Kanal #Sendezentrum](https://rocket.events.ccc.de/channel/sendezentrum)?)
-* Sendezentrum @ rC3 Map - was soll drauf? Welche "Podcasting Gimmicks" brauchen wir noch?
-* ...
+* Projekt-Infrastruktur: [Orga-Thread im Sendegate](https://sendegate.de/t/sendezentrum-rc3-orga-thread), GitHub Repo, Wiki, Board verwenden?, Chat (CCC Rocket.Chat im [Kanal #Sendezentrum](https://rocket.events.ccc.de/channel/sendezentrum))
+* Sendezentrum @ rC3 Map in diesem Repo (wird später in rC3 World übernommen) - was soll drauf? Welche "Podcasting Gimmicks" brauchen wir noch (Tiles für H6, DT297, Podhörnchen)?
+* Koordinator*in Tische/Projekte (Ultraschall, Studiolink etc. s.o.)
+* Koordinator*in Podcasting-Tische (Programm, pretalx, Technik)
+* Koordinator*in Bühne (Machen wir eine ja/nein? Programm, pretalx, mit DLF?, Heise (habe Jürgen angesprochen))
+* Wenn Bühne JA: Bühne Jitsi vs. Ultraschall/Studiolink? Auditorium YouTube (aus Jitsi) vs. Studiolink on Air vs. VOC (evtl. sind wir für VOC schon zu spät dran)
+* Koordinator*in Podcastpat*innen (Tisch im Eingangsbereich, Schichtplan, kein Junghackertag dieses Jahr)
+* Social Media Manager*in (Becci kann dieses Jahr nicht, Übernahmee Twitter-Account mit Claudia/Ralf besprechen)
 
 # Assembly-Tische
 * Ultraschall: Ralf Stockmann
