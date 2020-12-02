@@ -29,6 +29,8 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 * Bühne / Livepodcast: virtuelles Saalmikro mit MikroEngel, wie? (Warteschlange)
 * Infodesk-Symbol "I" für Besucher / Display am Eingang mit Sitemap / Links / pretalx
 * später/sonstiges: Ruheecke / Pausenmusik / Telefoneinwahl zu Live-Podcasts / Livestream über Telefon /  VoIP/Studiolink für Podcast-Teilnehmer als Backup bzw. mehrere Telefonnummern für extern zugeschaltete Gäste / Video für Podcastteilnehmer (Rechner/Leitung zusammen mit Audio!) / wie verfahren, wenn Störer kommen?
+* Ein Blick auf die Usability (Besucher und Podcaster)
+* Internationale Beschriftungen? Beschriftungen/Titel im WA: Was ist hier? Wozu?
 
 ## 2020-12-09
 * **Teilnehmer*innen:** ...
