@@ -4,7 +4,7 @@
 * [Simon Dückert](https://sendegate.de/u/simondueckert/summary)
 * ...
 
-**Ansprechen Orga:** Ludger, Rodi (Bühne), Thomas, Thomas (advi), Klaudia, Jörn, MacSnider (Podcasttisch?)
+**Ansprechen Orga:** Ludger, Roddi (Bühne), Thomas (tomww), Thomas (advi), Klaudia, Jörn, MacSnider (Podcasttisch?)
 
 **Ansprechen Tische, Projekte, Workshops, Sessions:** Ralf/Udo (Ultraschall), Sebastian (Studiolink), Christian (fyyd), Eric (Podlovers), Nele/Tine/Dirk/Lothar (Podcast:patinnen), Lars/Leonid (Corporate Podcasting), Daniela/Michaela/Nele (podcasterinnen.org), Thorsten (podcamp), Sebastian (Podstock), Sven (Grafik/Podcast Cover), Nicolas, Melanie, Henning (Wissenschaftspodcasts), C-Radar (DJ-Spock auf Rocket.Chat), Jürgen K (Deutschlandfunk/Bühne)
 
