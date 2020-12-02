@@ -15,6 +15,7 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 ## 2020-12-02
 * **Teilnehmer*innen:** Simon, ...
 * **Ziel:** wir wissen, wer in der Orga des Sendezentrums 2020 dabei ist, wie wir zusammenarbeiten, was wir (grob) machen wollen und wer welche Aufgaben übernimmt
+* Doku zur Sendezentrum-Orga (was darf offen sein, was braucht Zugriffsschutz)
 * Wer hat wie viel Zeit? Wer will sich wo einbringen?
 * Projekt-Infrastruktur: [Orga-Thread im Sendegate](https://sendegate.de/t/sendezentrum-rc3-orga-thread), GitHub Repo, Wiki, Board verwenden?, Chat (CCC Rocket.Chat im [Kanal #Sendezentrum](https://rocket.events.ccc.de/channel/sendezentrum))
 * Sendezentrum @ rC3 Map in diesem Repo (wird später in rC3 World übernommen) - was soll drauf? Welche "Podcasting Gimmicks" brauchen wir noch (Tiles für H6, DT297, Podhörnchen)?
@@ -22,9 +23,12 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 * Koordinator*in Tische/Projekte (Ultraschall, Studiolink etc. s.o.)
 * Koordinator*in Podcasting-Tische (Programm, pretalx, Technik)
 * Koordinator*in Bühne (Machen wir eine ja/nein? Programm, pretalx, mit DLF?, Heise (habe Jürgen angesprochen))
-* Wenn Bühne JA: Bühne Jitsi vs. Ultraschall/Studiolink? Auditorium YouTube (aus Jitsi) vs. Studiolink on Air vs. VOC (evtl. sind wir für VOC schon zu spät dran)
+* Wenn Bühne JA: Bühne Jitsi vs. Ultraschall/Studiolink? Auditorium YouTube (aus Jitsi) vs. Studiolink on Air vs. VOC (evtl. sind wir für VOC schon zu spät dran - wer kann das prüfen?)
 * Koordinator*in Podcastpat*innen (Tisch im Eingangsbereich, Schichtplan, kein Junghackertag dieses Jahr)
 * Social Media Manager*in (Becci kann dieses Jahr nicht, Übernahmee Twitter-Account mit Claudia/Ralf besprechen)
+* Bühne / Livepodcast: virtuelles Saalmikro mit MikroEngel, wie? (Warteschlange)
+* Infodesk für Besucher / Display am Eingang mit Sitemap / Links / pretalx
+* später/sonstiges: Ruheecke / Pausenmusik / Telefoneinwahl zu Live-Podcasts / Livestream über Telefon /  VoIP/Studiolink für Podcast-Teilnehmer als Backup bzw. mehrere Telefonnummern für extern zugeschaltete Gäste / Video für Podcastteilnehmer (Rechner/Leitung zusammen mit Audio!) / wie verfahren, wenn Störer kommen?
 
 ## 2020-12-09
 * **Teilnehmer*innen:** ...
