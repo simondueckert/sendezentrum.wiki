@@ -12,7 +12,7 @@
 Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/projects/1).
 
 # Orga-Treffen
-## 2020-mm-yy (tbd)
+## 2020-12-02
 * Teilnehmer*innen: Simon, ...
 * Ziel: wir wissen, wer in der Orga des Sendezentrums 2020 dabei ist, wie wir zusammenarbeiten, was wir (grob) machen wollen und wer welche Aufgaben übernimmt
 * Wer hat wie viel Zeit? Wer will sich wo einbringen?
@@ -25,6 +25,18 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 * Wenn Bühne JA: Bühne Jitsi vs. Ultraschall/Studiolink? Auditorium YouTube (aus Jitsi) vs. Studiolink on Air vs. VOC (evtl. sind wir für VOC schon zu spät dran)
 * Koordinator*in Podcastpat*innen (Tisch im Eingangsbereich, Schichtplan, kein Junghackertag dieses Jahr)
 * Social Media Manager*in (Becci kann dieses Jahr nicht, Übernahmee Twitter-Account mit Claudia/Ralf besprechen)
+
+## 2020-12-09
+* Teilnehmer*innen: ...
+* Ziel: ...
+
+## 2020-12-16
+* Teilnehmer*innen: ...
+* Ziel: ...
+
+## 2020-12-23(?)
+* Teilnehmer*innen: ...
+* Ziel: ...
 
 # Assembly-Tische
 * Ultraschall: Ralf Stockmann
