@@ -30,7 +30,8 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 * Infodesk-Symbol "I" für Besucher / Display am Eingang mit Sitemap / Links / pretalx
 * später/sonstiges: Ruheecke / Pausenmusik / Telefoneinwahl zu Live-Podcasts / Livestream über Telefon /  VoIP/Studiolink für Podcast-Teilnehmer als Backup bzw. mehrere Telefonnummern für extern zugeschaltete Gäste / Video für Podcastteilnehmer (Rechner/Leitung zusammen mit Audio!) / wie verfahren, wenn Störer kommen?
 * Ein Blick auf die Usability (Besucher und Podcaster)
-* Internationale Beschriftungen? Beschriftungen/Titel im WA: Was ist hier? Wozu?
+* Internationale Beschriftungen? Beschriftungen/Titel im WA: Was ist hier? Wozu ist es hier?
+* Was wollen die Podcaster vom Sendezentrum? Was wollen die Besucher vom Sendzentrum?
 
 ## 2020-12-09
 * **Teilnehmer*innen:** ...
