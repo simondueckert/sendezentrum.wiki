@@ -16,7 +16,7 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 * **Teilnehmer*innen:** Simon, ...
 * **Ziel:** wir wissen, wer in der Orga des Sendezentrums 2020 dabei ist, wie wir zusammenarbeiten, was wir (grob) machen wollen und wer welche Aufgaben übernimmt
 * Doku zur Sendezentrum-Orga (was darf offen sein, was braucht Zugriffsschutz)
-* Wer hat wie viel Zeit? Wer will sich wo einbringen?
+* Check-in: Wer hat wie viel Zeit? Wer will sich wo einbringen?
 * Projekt-Infrastruktur: [Orga-Thread im Sendegate](https://sendegate.de/t/sendezentrum-rc3-orga-thread), GitHub Repo, Wiki, Board verwenden?, Chat (CCC Rocket.Chat im [Kanal #Sendezentrum](https://rocket.events.ccc.de/channel/sendezentrum))
 * Sendezentrum @ rC3 Map in diesem Repo (wird später in rC3 World übernommen) - was soll drauf? Welche "Podcasting Gimmicks" brauchen wir noch (Tiles für H6, DT297, Podhörnchen)?
 * Problem iFrame einbetten: Seiten wie das Sendegate und pretalx lassen sich nicht per iFrame einbetten. Optionen: einbetten ermöglchen vs. nur Quellen verwenden, die das Einbetten zulassen.
