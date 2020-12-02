@@ -19,11 +19,17 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 * Check-in: Wer hat wie viel Zeit? Wer will sich wo einbringen?
 * Projekt-Infrastruktur: [Orga-Thread im Sendegate](https://sendegate.de/t/sendezentrum-rc3-orga-thread), GitHub Repo, Wiki, Board verwenden?, Chat (CCC Rocket.Chat im [Kanal #Sendezentrum](https://rocket.events.ccc.de/channel/sendezentrum))
 * Sendezentrum @ rC3 Map in diesem Repo (wird später in rC3 World übernommen) - was soll drauf? Welche "Podcasting Gimmicks" brauchen wir noch (Tiles für H6, DT297, Podhörnchen)?
+* Entscheidungen:
+* Bühne und Podcast-Tisch (Thomas, Roddi, Schaarsen, MacSnider?): ja, zu klären ist Technik (Jitsi, BBB, Ultraschall, MP3 in WA)
+* Workshop-Räume/Projekte: Simon
+* Podcastpat*innen-Tisch: Ludger?, Frank (übernimmt Schichten)
+* Karte (Simon, Daxi, Shiller, Leonid: Icons)
 * Problem iFrame einbetten: Seiten wie das Sendegate und pretalx lassen sich nicht per iFrame einbetten. Optionen: einbetten ermöglchen vs. nur Quellen verwenden, die das Einbetten zulassen.
+* WICHTIG: Technik-Check vor Weihnachten machen
 * Koordinator*in Tische/Projekte (Ultraschall, Studiolink etc. s.o.)
 * Koordinator*in Podcasting-Tische (Programm, pretalx, Technik)
 * Koordinator*in Bühne (Machen wir eine ja/nein? Programm, pretalx, mit DLF?, Heise (habe Jürgen angesprochen))
-* Wenn Bühne JA: Bühne Jitsi vs. Ultraschall/Studiolink? Auditorium YouTube (aus Jitsi) vs. Studiolink on Air vs. VOC (evtl. sind wir für VOC schon zu spät dran - wer kann das prüfen?)
+* Wenn Bühne JA: Bühne Jitsi vs. Ultraschall/Studiolink? Auditorium YouTube (aus Jitsi) vs. Studiolink on Air vs. VOC (evtl. sind wir für VOC schon zu spät dran - wer kann das prüfen?), wir müssten uns möglichst schnell bei Aufnahmeleitung meldem, Big Blue Button Instanz ist möglich
 * Koordinator*in Podcastpat*innen (Tisch im Eingangsbereich, Schichtplan, kein Junghackertag dieses Jahr)
 * Social Media Manager*in (Becci kann dieses Jahr nicht, Übernahmee Twitter-Account mit Claudia/Ralf besprechen)
 * Bühne / Livepodcast: virtuelles Saalmikro mit MikroEngel, wie? (Warteschlange)
