@@ -60,3 +60,12 @@ Verwalten wir in [diesem Board](https://github.com/simondueckert/sendezentrum/pr
 * [rC3 Assembly Liste](https://signup.c3assemblies.de/assemblies) mit der [Sendezentrum Assembly](https://signup.c3assemblies.de/assembly/777b079f-16b5-41d8-af4b-cb5d9d9bc78d).
 * [rC3 Design](https://events.ccc.de/2020/11/12/rc3-design-release/)
 * [rC3 World Howto](https://howto.rc3.world/) (die Welt basiert auf [Workadventu.re](https://howto.rc3.world/)
+* [Rocketchat rC3-World für Workadventure-Themen](https://rocket.events.ccc.de/channel/rc3-world)
+
+# Aus dem Workadventure-Meeting:
+* Jede Map bekommt eine eigene WA Instanz.
+* 200-300 gleichzeitige Nutzer sind sohl getestet pro Instanz
+* Wenn mehr gewünscht wird, soll man mehrere Maps machen. (nötig für uns?)
+
+## Fragen meinerseits (Daxi)
+* Standard-Design verwenden oder an das Raumschiff-Design des rC3 anlehnen?
